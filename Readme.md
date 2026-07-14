@@ -1,6 +1,8 @@
 # Foldable Portable Gantry Crane — 80 lb Humanoid Robot Service Crane
 
-![Gantry crane demo](gantry_crane_demo.mp4)
+<!-- After uploading assets/gantry_crane_demo.mp4 via a GitHub issue/PR comment, replace the line below with the real CDN URL (e.g. https://github.com/user-attachments/assets/xxxxxxxx-...) -->
+
+https://github.com/user-attachments/assets/REPLACE-WITH-REAL-URL
 
 > [View CAD on Onshape](https://cad.onshape.com/documents/eab738cb09512112b942656b/w/6f2362a4873288566e4dc33d/e/5185ef7a138574192b09f543?renderMode=0&uiState=6a55a86cb4b1578a86c90bdb)
 
